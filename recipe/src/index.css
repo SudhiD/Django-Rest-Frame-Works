@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+:root {
+  --primary-color: #FF5E36;
+  --primary-grad: linear-gradient(135deg, #FF5E36 0%, #FF8236 100%);
+  --primary-hover: #E04B24;
+  --secondary-color: #FDB813;
+  --bg-color: #FAF9F6;
+  --card-bg: #FFFFFF;
+  --text-dark: #1E2329;
+  --text-muted: #64748B;
+  --border-color: #E2E8F0;
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 20px 45px rgba(0, 0, 0, 0.1);
+  --border-radius-sm: 8px;
+  --border-radius-md: 14px;
+  --border-radius-lg: 20px;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+/* Custom Premium Navbar Overrides */
+.navbar {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.navbar-brand {
+  font-family: var(--font-heading);
+  letter-spacing: 0.5px;
+  color: var(--text-dark) !important;
+}
+
+.navbar-brand span {
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-link {
+  color: var(--text-muted) !important;
+  font-weight: 500;
+  padding: 8px 16px !important;
+  border-radius: var(--border-radius-sm);
+  transition: all 0.25s ease;
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+  background-color: rgba(255, 94, 54, 0.05);
+}
+
+/* Form Controls & Inputs */
+.form-control, .form-select {
+  border-radius: var(--border-radius-md);
+  border: 1.5px solid var(--border-color);
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--text-dark);
+  background-color: #FFFFFF;
+  transition: all 0.25s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary-color);
+  outline: 0;
+  box-shadow: 0 0 0 4px rgba(255, 94, 54, 0.15);
+  background-color: #FFFFFF;
+}
+
+.form-label {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: var(--text-dark);
+}
+
+/* Buttons */
+.btn {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border-radius: var(--border-radius-md);
+  padding: 11px 24px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  letter-spacing: 0.2px;
+}
+
+.btn-primary {
+  background: var(--primary-grad) !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(255, 94, 54, 0.2);
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 94, 54, 0.35);
+  background: var(--primary-grad) !important;
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: #FFFFFF !important;
+  border: 1.5px solid var(--border-color) !important;
+  color: var(--text-dark) !important;
+}
+
+.btn-secondary:hover {
+  background-color: #F8FAFC !important;
+  border-color: #CBD5E1 !important;
+  transform: translateY(-2px);
+}
+
+.btn-danger {
+  background-color: #FF3B30 !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 14px rgba(255, 59, 48, 0.2);
+}
+
+.btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 59, 48, 0.35);
+  background-color: #E03126 !important;
+}
+
+.btn-light {
+  background-color: #FFFFFF !important;
+  border: 1.5px solid var(--border-color) !important;
+  color: var(--text-dark) !important;
+}
+
+.btn-light:hover {
+  background-color: rgba(255, 94, 54, 0.05) !important;
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius-lg);
+  border: 1px solid rgba(0, 0, 0, 0.03);
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.card-img-top {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Pill / Badges */
+.badge-pill {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 50px;
+  background-color: rgba(255, 94, 54, 0.08);
+  color: var(--primary-color);
+  margin-right: 6px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-pill-secondary {
+  background-color: rgba(253, 184, 19, 0.1);
+  color: #D99B00;
+}
+
+/* Tables */
+.table {
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  border: none;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-sm);
+}
+
+.table thead th {
+  background-color: #0F172A !important;
+  color: #FFFFFF !important;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  border: none;
+  padding: 16px 20px;
+}
+
+.table tbody td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.01);
+}
+
+/* Custom Containers */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at 10% 20%, rgba(255, 94, 54, 0.03) 0%, rgba(255, 255, 255, 0) 90%);
+}
+
+.auth-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: var(--border-radius-lg);
+  background: #FFFFFF;
+}
+
+/* Alert / Confirmation Box Styling */
+.alert {
+  border-radius: var(--border-radius-md);
+  padding: 16px 20px;
+  font-weight: 500;
+}
+
+/* Review Item Styling */
+.list-group-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md) !important;
+  margin-bottom: 12px;
+  padding: 16px 20px;
+  background: #FFFFFF;
+  box-shadow: var(--shadow-sm);
+}
